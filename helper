@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# SecSET - helper - 2025
+
+check_os(){
+
+}
